@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 327706730dfadab4f85c64e469529fd8, type: 3}
+  m_Name: DGAssets
+  m_EditorClassIdentifier: DriveGame.Runtime::DriveGame.DGAssets
+  palette: {fileID: 2100000, guid: b52312c928209c64fa10eeabb5918f56, type: 2}
+  paletteNight: {fileID: 2100000, guid: f5bd8508e9a59b04dbad81bb270297d7, type: 2}
+  unlit: {fileID: 2100000, guid: 02bd064339271a040b90b24d6e0454a2, type: 2}
+  shadow: {fileID: 2100000, guid: d4a165b72c7e0fe46a9086741ddea1c5, type: 2}
+  marker: {fileID: 2100000, guid: 41cbdcd675fde0741a3fc35effbecdab, type: 2}
+  leanPipeline: {fileID: 11400000, guid: b440c904a89e2c347968698003248500, type: 2}
+  carGloss: {fileID: 2100000, guid: b16e5d59204d87f498ec0fa74844daff, type: 2}
+  particle: {fileID: 2100000, guid: 79cb0db96e9e657408c87edcdbcf9809, type: 2}
+  sky: {fileID: 2100000, guid: 547f20ca101b3c54bb0e4ed07af69ea1, type: 2}
+  postProfile: {fileID: 11400000, guid: 1a4e547576f25b24e8f26850a48bb2c2, type: 2}
+  round: {fileID: 21300000, guid: ded81cfdd49bcce44a5088f02f087557, type: 3}
+  roundOutline: {fileID: 21300000, guid: 3321caf293713a546893e1270b7ad9eb, type: 3}
+  circle: {fileID: 21300000, guid: a93168670b950ea4b918f3bef3fc321d, type: 3}
+  ring: {fileID: 21300000, guid: be7b64de32fd02144976a31dce9d698f, type: 3}
+  star: {fileID: 21300000, guid: bf799758e76206c479dd386500d79106, type: 3}
+  coin: {fileID: 21300000, guid: 81c2404b3a0d3d14480f46a6a6e1ecfa, type: 3}
+  pause: {fileID: 21300000, guid: 2ae94d40b5774034cb2aa96ea1b56242, type: 3}
+  play: {fileID: 21300000, guid: f00765a9310cc1d4ba5937221c9669c5, type: 3}
+  retry: {fileID: 21300000, guid: ccc411d0b99fdec41b136e139c77c09a, type: 3}
+  home: {fileID: 21300000, guid: 48b735bb858e67c42bc57296f325a1c2, type: 3}
+  next: {fileID: 21300000, guid: 7523179ffd7106940853ae23c8dc6bbb, type: 3}
+  back: {fileID: 21300000, guid: 6a18d1df284787b48877a2e96588a630, type: 3}
+  cameraIcon: {fileID: 21300000, guid: b1fc54523fea42341bc13b11bf943fec, type: 3}
+  wheel: {fileID: 21300000, guid: c982031b31f09ac439e233d8cd8c3441, type: 3}
+  gasPedal: {fileID: 21300000, guid: 26cb041937ea5cb4782e875c26a2682c, type: 3}
+  brakePedal: {fileID: 21300000, guid: cceae09140f06254bb6a50807313b831, type: 3}
+  lockIcon: {fileID: 21300000, guid: 09a4048dc5a0bd74ca071ea2292b3b5d, type: 3}
+  fuel: {fileID: 21300000, guid: 7ffbf5df0d0d6134cb90a67e576f38d8, type: 3}
+  sound: {fileID: 21300000, guid: 6b137ddb4ec58fe49a43725677dc8f30, type: 3}
+  soundOff: {fileID: 21300000, guid: 110a26683270d1f45881203888796842, type: 3}
+  settings: {fileID: 21300000, guid: 775f78c5a780c1f44860c8a200b46b4a, type: 3}
+  check: {fileID: 21300000, guid: de1a011867886a6489665e9fe49d0859, type: 3}
+  car: {fileID: 21300000, guid: 775c69b0cb5998c4aa86b6bc8e7cc6ff, type: 3}
+  trophy: {fileID: 21300000, guid: a7d5ddd1a7915b043895a18090a0e1f9, type: 3}
+  arrow: {fileID: 21300000, guid: e3bd922dcf200f6448e34fa95bddc596, type: 3}
+  wrench: {fileID: 21300000, guid: 2b942321c008d8442bab49fb43b097fc, type: 3}
+  flag: {fileID: 21300000, guid: 26a671758ca4a1344bc9c085e7a74c3c, type: 3}
+  horn: {fileID: 21300000, guid: b917ca50abf17ea4c870bdf2b4d92d50, type: 3}
+  playerCar: {fileID: 4767861476364596899, guid: 2533a3dac38d2b147988e8cc0c2e152a, type: 3}
+  playerBodies:
+  - {fileID: 4300000, guid: 7ff97d71190395c4e9bc81e19defb98e, type: 2}
+  - {fileID: 4300000, guid: c3139b59b4db01049b005d6c5e744bd3, type: 2}
+  - {fileID: 4300000, guid: 403ac3b6df3ae8645adc5933a4725a1b, type: 2}
+  - {fileID: 4300000, guid: 57f9fcc753bda0244a5c406bb8a9febe, type: 2}
+  - {fileID: 4300000, guid: 6f716e0b3f19cce4086320eb5f7018e5, type: 2}
+  - {fileID: 4300000, guid: 2a8e84688b2db3b46acb81a6ef4f3900, type: 2}
+  - {fileID: 4300000, guid: 9f2c12689b22b1840ba7e38207d98d92, type: 2}
+  - {fileID: 4300000, guid: ac31b15d5a442c6418e302de05eac773, type: 2}
+  trafficCars:
+  - {fileID: 4532278032459116082, guid: 5e873d57e0fe5d242af3381a32e39405, type: 3}
+  - {fileID: 3311135154068400268, guid: 3418f21a9eddb75468f5010283a3ff8d, type: 3}
+  - {fileID: 6440487830819566564, guid: 7b32dbdc3430faf42bd0c1b8920595ea, type: 3}
+  - {fileID: 1146226760629540088, guid: 44459f8c753248d4788190f49b8504e6, type: 3}
+  - {fileID: 9110266957193384710, guid: 6e4c0b6174850e6479a16d905a2b9858, type: 3}
+  - {fileID: 6349636750177721777, guid: 24df2e1218fdad844be41df34a38e902, type: 3}
+  - {fileID: 5153497995483225551, guid: f1606c3ce8cbb3542a7766f6f692e1c8, type: 3}
+  - {fileID: 5943635615104140004, guid: 836635f1a1d9a304ab94ba31918cd125, type: 3}
+  - {fileID: 5608130869399078552, guid: e1e88dab41bd46e478640434f6cf07a9, type: 3}
+  - {fileID: 7433193045420421549, guid: c04974f8be1215845897b27602434093, type: 3}
+  - {fileID: 3216637598936500539, guid: 01aaeb55cab81ba438938509faf4b45d, type: 3}
+  - {fileID: 4535643128494370651, guid: 90609ad4c96c24a4283c65ce84fe737c, type: 3}
+  - {fileID: 5604707239164351036, guid: 4be1ae29ff35bdf4184aa4f0e4a91f10, type: 3}
+  - {fileID: 5570047322853410145, guid: 625a2e6b750fd584a82f886ab5e24fa0, type: 3}
+  - {fileID: 5735903699010911115, guid: ef7466a4927016b41a4901b8b5917b4e, type: 3}
+  - {fileID: 2814916339397866861, guid: 6a6c4c433b82fc849bd31e1946c27133, type: 3}
+  hillVehicles:
+  - {fileID: 6810237391881012208, guid: 57eed56952bed6c4d865801dfaa5d860, type: 3}
+  - {fileID: 7565031933597664015, guid: d5af22bf1f2b5314fa91813280497cce, type: 3}
+  - {fileID: 1876826796544631873, guid: d19867f0b241469459d92f6215333b59, type: 3}
+  coin3D: {fileID: 5139515117430317052, guid: 3bc2de4b9a609cf4f80a6fd3c9c022bc, type: 3}
+  coinHill: {fileID: 5139515117430317052, guid: 3bc2de4b9a609cf4f80a6fd3c9c022bc, type: 3}
+  fuelCan: {fileID: 4077901587717460893, guid: cf201b1ed06291344afb024f18bec3fe, type: 3}
+  cone: {fileID: 3446756908016441443, guid: 586f234f0262b4c4480e16715cfc00df, type: 3}
+  checkpointGate: {fileID: 7973580793366439569, guid: 7b2fa5cb06e901f449fd95aa6d245f57, type: 3}
